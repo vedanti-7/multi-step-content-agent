@@ -1,0 +1,7 @@
+.env
+.venv-contentpack/
+logs/
+output/
+.cache/
+__pycache__/
+.DS_Store

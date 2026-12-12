@@ -1,0 +1,10 @@
+TOOL CALLS LOGGED: 20
+  call_llm: 10
+  web_search: 10
+  errors: 0
+  cached replays (<0.05s): 0
+TOKENS: prompt 12381 | completion 5546
+RUN TIME: 73.7s
+RESEARCH: 17 sources, 17 verified facts, 9 rejected
+REVIEWER (first draft): 5 catches -> {'banned_language': 2, 'blog_length': 1, 'unsupported': 2}
+REVIEWER (after revision): 3 remaining -> verdict: needs_revision

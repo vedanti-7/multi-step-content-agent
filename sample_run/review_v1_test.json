@@ -1,0 +1,54 @@
+{
+  "verdict": "needs_revision",
+  "sentences_checked": 33,
+  "issue_count": 6,
+  "by_check": {
+    "banned_language": 3,
+    "detail_not_in_evidence": 2,
+    "blog_length": 1
+  },
+  "issues": [
+    {
+      "layer": "mechanical",
+      "check": "banned_language",
+      "id": "blog-5",
+      "sentence": "This is essential for staying dry and warm [S1][S6].",
+      "reason": "uses banned word 'essential'"
+    },
+    {
+      "layer": "mechanical",
+      "check": "detail_not_in_evidence",
+      "id": "blog-8",
+      "sentence": "Nike's winter running shoes are equipped with a waterproof GORE-TEX upper and a grippy outsole, helping you tackle wet conditions with confidence [S5].",
+      "reason": "details not found in the cited evidence: ['GORE-TEX']"
+    },
+    {
+      "layer": "mechanical",
+      "check": "detail_not_in_evidence",
+      "id": "newsletter-4",
+      "sentence": "Our winter shoes with GORE-TEX and grippy outsoles are perfect for handling wet conditions [S5].",
+      "reason": "details not found in the cited evidence: ['GORE-TEX']"
+    },
+    {
+      "layer": "mechanical",
+      "check": "banned_language",
+      "id": "newsletter-4",
+      "sentence": "Our winter shoes with GORE-TEX and grippy outsoles are perfect for handling wet conditions [S5].",
+      "reason": "uses banned word 'perfect'"
+    },
+    {
+      "layer": "mechanical",
+      "check": "banned_language",
+      "id": "newsletter-6",
+      "sentence": "Running during the colder months can help maintain your fitness levels and prevent weight gain [S14][S15].",
+      "reason": "uses banned word 'prevent'"
+    },
+    {
+      "layer": "mechanical",
+      "check": "blog_length",
+      "id": "blog",
+      "sentence": "",
+      "reason": "blog is 209 words (target 300-500)"
+    }
+  ]
+}

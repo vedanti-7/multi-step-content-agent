@@ -1,0 +1,33 @@
+{
+  "verdict": "needs_revision",
+  "sentences_checked": 27,
+  "issue_count": 3,
+  "by_check": {
+    "banned_language": 1,
+    "blog_length": 1,
+    "unsupported": 1
+  },
+  "issues": [
+    {
+      "layer": "mechanical",
+      "check": "banned_language",
+      "id": "blog-9",
+      "sentence": "The shoes' coverage around the ankle also prevents snow from entering, while reflective elements further boost your visibility in low-light conditions [S10][S12].",
+      "reason": "uses banned word 'prevents'"
+    },
+    {
+      "layer": "mechanical",
+      "check": "blog_length",
+      "id": "blog",
+      "sentence": "",
+      "reason": "blog is 233 words (target 300-500)"
+    },
+    {
+      "layer": "llm",
+      "check": "unsupported",
+      "id": "blog-13",
+      "sentence": "Gear up with Nike's winter running shoes for cushioning and traction, designed to support you through challenging weather [S13].",
+      "reason": "evidence says: features ZoomX foam stacked on top of ReactX foam for a soft, comfortable ride | S13 mentions cushioning, but not traction or weather support."
+    }
+  ]
+}

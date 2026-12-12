@@ -1,0 +1,47 @@
+{
+  "verdict": "needs_revision",
+  "sentences_checked": 27,
+  "issue_count": 5,
+  "by_check": {
+    "banned_language": 2,
+    "blog_length": 1,
+    "unsupported": 2
+  },
+  "issues": [
+    {
+      "layer": "mechanical",
+      "check": "banned_language",
+      "id": "blog-10",
+      "sentence": "Ankle coverage prevents snow from creeping in, while reflective elements enhance visibility, giving you confidence in cold weather [S10][S12].",
+      "reason": "uses banned word 'prevents'"
+    },
+    {
+      "layer": "mechanical",
+      "check": "banned_language",
+      "id": "newsletter-2",
+      "sentence": "Our latest insights focus on essential strategies and gear for running during the colder months.",
+      "reason": "uses banned word 'essential'"
+    },
+    {
+      "layer": "mechanical",
+      "check": "blog_length",
+      "id": "blog",
+      "sentence": "",
+      "reason": "blog is 222 words (target 300-500)"
+    },
+    {
+      "layer": "llm",
+      "check": "unsupported",
+      "id": "blog-3",
+      "sentence": "Layering is key to staying warm and comfortable.",
+      "reason": "evidence says: none | The concept of layering is mentioned in sources, but no source explicitly states layering is key to comfort and warmth."
+    },
+    {
+      "layer": "llm",
+      "check": "unsupported",
+      "id": "blog-7",
+      "sentence": "Visibility is crucial when daylight is scarce.",
+      "reason": "evidence says: none | General statement not directly supported by evidence."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "seconds": 73.7,
+  "sources": 17,
+  "facts_verified": 17,
+  "facts_rejected": 9,
+  "issues_initial": 5,
+  "issues_final": 3,
+  "final_verdict": "needs_revision"
+}

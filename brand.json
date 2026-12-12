@@ -1,0 +1,20 @@
+{
+  "name": "Nike",
+  "industry": "Athletic footwear and apparel",
+  "audience": "Everyday runners and gym-goers aged 18-40 who want motivation and practical training advice",
+  "voice": {
+    "tone": "Bold, direct, motivational, never preachy",
+    "style": "Short punchy sentences. Second person ('you'). Active verbs.",
+    "avoid": ["medical advice", "guaranteed results", "disparaging competitors"]
+  },
+  "content_pillars": [
+    "Running and training tips",
+    "Sustainability and innovation",
+    "Athlete stories",
+    "Product technology"
+  ],
+  "week_theme": "Getting started with running this winter",
+  "claims_policy": "Every statistic, date, product claim, or quote must come from a cited source. If no source exists, do not state it as fact.",
+  "competitors": ["Adidas", "Hoka", "Brooks", "Puma", "ASICS", "New Balance", "Under Armour", "Salomon", "Saucony", "On Running"]
+  
+}

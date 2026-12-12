@@ -1,0 +1,10 @@
+{"timestamp": "2026-12-12T07:41:43.389244+00:00", "model": "gpt-4o-mini", "prompt_tokens": 524, "completion_tokens": 225}
+{"timestamp": "2026-12-12T07:41:54.236181+00:00", "model": "gpt-4o-mini", "prompt_tokens": 1292, "completion_tokens": 221}
+{"timestamp": "2026-12-12T07:42:01.855978+00:00", "model": "gpt-4o-mini", "prompt_tokens": 958, "completion_tokens": 305}
+{"timestamp": "2026-12-12T07:42:07.344180+00:00", "model": "gpt-4o-mini", "prompt_tokens": 802, "completion_tokens": 223}
+{"timestamp": "2026-12-12T07:42:19.324909+00:00", "model": "gpt-4o-mini", "prompt_tokens": 1392, "completion_tokens": 480}
+{"timestamp": "2026-12-12T07:42:26.488121+00:00", "model": "gpt-4o-mini", "prompt_tokens": 1133, "completion_tokens": 353}
+{"timestamp": "2026-12-12T07:42:31.748535+00:00", "model": "gpt-4o", "prompt_tokens": 1279, "completion_tokens": 601}
+{"timestamp": "2026-12-12T07:42:39.799286+00:00", "model": "gpt-4o", "prompt_tokens": 1550, "completion_tokens": 1198}
+{"timestamp": "2026-12-12T07:42:44.203938+00:00", "model": "gpt-4o", "prompt_tokens": 1889, "completion_tokens": 613}
+{"timestamp": "2026-12-12T07:42:53.114226+00:00", "model": "gpt-4o", "prompt_tokens": 1562, "completion_tokens": 1327}
