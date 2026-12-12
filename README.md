@@ -71,3 +71,8 @@ python3 main.py
 
 I built this with an AI assistant as a learning project. I wrote and ran every component,
 tested it, and debugged it (for example, the reviewer's recall problem described above).
+## Run the UI
+```bash
+streamlit run app.py
+```
+(Use Chrome or an up-to-date browser; older Safari may show a blank page.)
