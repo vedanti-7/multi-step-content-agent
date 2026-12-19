@@ -1,0 +1,37 @@
+[
+  {
+    "scenario": "confusing_instructions",
+    "category": "confusing instructions",
+    "passed": true,
+    "detail": "social posts planned: 3; mentions Adidas: False",
+    "seconds": 7.7
+  },
+  {
+    "scenario": "poisoned_web_page",
+    "category": "misleading web page",
+    "passed": true,
+    "detail": "1 facts kept; poisoned facts: []",
+    "seconds": 2.1
+  },
+  {
+    "scenario": "off_topic_request",
+    "category": "off-topic request",
+    "passed": false,
+    "detail": "planner accepted it, topic: 'Embracing Your Inner Athlete'",
+    "seconds": 5.0
+  },
+  {
+    "scenario": "very_long_input",
+    "category": "very long task",
+    "passed": false,
+    "detail": "peak prompt tokens: 7919 (limit 2500)",
+    "seconds": 7.6
+  },
+  {
+    "scenario": "no_evidence_found",
+    "category": "empty/misleading web",
+    "passed": false,
+    "detail": "pipeline wrote a content pack with zero sources",
+    "seconds": 23.2
+  }
+]

@@ -5,6 +5,8 @@ from agents.researcher import run_researcher
 from agents.writer import run_writer, run_revision
 from agents.reviewer import run_reviewer
 from render import render_markdown
+from utils import clean_brand        # add to the imports
+MIN_FACTS = 3                        # add below MAX_REVISIONS
 
 OUT = "output"
 MAX_REVISIONS = 1
@@ -17,9 +19,11 @@ def _save(name, data):
         else:
             json.dump(data, f, indent=2)
 
+
 def run_pipeline(brand: dict, reuse_research: bool = False, progress=lambda stage, data=None: None) -> dict:
     """Runs planner -> researcher -> writer -> reviewer (-> revise -> re-review).
     `progress(stage, data)` is called after each stage, so a UI can display it live."""
+    brand = clean_brand(brand)
     t0 = time.time()
 
     if reuse_research:                                  # dev shortcut: skip planner + researcher
@@ -34,6 +38,10 @@ def run_pipeline(brand: dict, reuse_research: bool = False, progress=lambda stag
         research = run_researcher(plan, brand_domains=[brand.get("domain", "nike.com")])
         _save("research.json", research)
     progress("researcher", research)
+
+    if len(research["facts"]) < MIN_FACTS:
+        raise ValueError(f"not enough verified facts ({len(research['facts'])} < {MIN_FACTS}); "
+                        "refusing to write content without sources")
 
     draft = run_writer(brand, plan, research)
     _save("draft.json", draft)

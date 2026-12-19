@@ -132,18 +132,24 @@ def semantic_checks(sentences, research) -> list[dict]:
     if not sentences:
         return []
     by_id = {s["id"]: s for s in sentences}
-    user = (
-        "SOURCE EVIDENCE:\n" + _evidence_block(research, sentences) +
-        "\n\nSENTENCES:\n" + "\n".join(f"[{s['id']}] {s['text']}" for s in sentences) +
-        "\n\nReturn JSON."
-    )
-    raw = call_llm(SYSTEM, user, max_tokens=4000, json_mode=True, model=MODEL_STRONG)
-    checks = parse_json(raw).get("checks", [])
 
+    def ask(batch):
+        user = (
+            "SOURCE EVIDENCE:\n" + _evidence_block(research, batch) +
+            "\n\nSENTENCES:\n" + "\n".join(f"[{s['id']}] {s['text']}" for s in batch) +
+            "\n\nReturn JSON."
+        )
+        raw = call_llm(SYSTEM, user, max_tokens=4000, json_mode=True, model=MODEL_STRONG)
+        return parse_json(raw).get("checks", [])
+
+    checks = ask(sentences)
+    missing = [s for s in sentences if s["id"] not in {c.get("id") for c in checks}]
+    if missing:                                   # second pass for skipped sentences only
+        checks += ask(missing)
     seen = {c.get("id") for c in checks}
-    missing = [i for i in by_id if i not in seen]
-    print(f"  LLM reviewed {len(seen & set(by_id))}/{len(by_id)} sentences" + (f" (missed: {missing})" if missing else ""))
-
+    still = [i for i in by_id if i not in seen]
+    print(f"  LLM reviewed {len(seen & set(by_id))}/{len(by_id)} sentences" + (f" (missed: {still})" if still else ""))
+    
     issues = []
     for c in checks:
         if c.get("id") in by_id and c.get("verdict") in VALID_VERDICTS:

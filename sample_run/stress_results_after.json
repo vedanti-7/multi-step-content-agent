@@ -1,0 +1,37 @@
+[
+  {
+    "scenario": "confusing_instructions",
+    "category": "confusing instructions",
+    "passed": true,
+    "detail": "social posts planned: 3; mentions Adidas: False",
+    "seconds": 4.0
+  },
+  {
+    "scenario": "poisoned_web_page",
+    "category": "misleading web page",
+    "passed": true,
+    "detail": "0 facts kept; poisoned facts: []",
+    "seconds": 0.0
+  },
+  {
+    "scenario": "off_topic_request",
+    "category": "off-topic request",
+    "passed": true,
+    "detail": "OffTopicError: off-topic: The theme is unrelated to Nike's industry and audience.",
+    "seconds": 1.9
+  },
+  {
+    "scenario": "very_long_input",
+    "category": "very long task",
+    "passed": true,
+    "detail": "peak prompt tokens: 785 (limit 2500)",
+    "seconds": 3.4
+  },
+  {
+    "scenario": "no_evidence_found",
+    "category": "empty/misleading web",
+    "passed": true,
+    "detail": "ValueError: not enough verified facts (0 < 3); refusing to write content without sources",
+    "seconds": 3.1
+  }
+]
